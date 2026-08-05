@@ -239,6 +239,28 @@ button:focus-visible {
   font-size: 15px;
 }
 
+.biography-actions {
+  margin-top: 22px;
+}
+
+.cv-button {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 17px;
+  color: #fff;
+  background: var(--blue);
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cv-button:hover {
+  color: #fff;
+  background: #317b97;
+  text-decoration: none;
+}
+
 .interest-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -347,6 +369,18 @@ button:focus-visible {
 
 .entry.compact {
   padding: 20px 0 16px;
+}
+
+.entry .degree-result {
+  margin: 8px 0 2px;
+  color: var(--heading);
+  font-size: 15px;
+}
+
+.entry .degree-highlights {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 #skills p {
