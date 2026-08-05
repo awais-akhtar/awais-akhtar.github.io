@@ -387,6 +387,19 @@ button:focus-visible {
   color: var(--muted);
 }
 
+.skills-list {
+  display: grid;
+  gap: 13px;
+}
+
+.skills-list p {
+  margin: 0;
+}
+
+.skills-list strong {
+  color: var(--heading);
+}
+
 .site-footer {
   color: #d4d8db;
   background: #2f3539;
