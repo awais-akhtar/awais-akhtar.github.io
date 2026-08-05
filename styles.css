@@ -296,6 +296,14 @@ button:focus-visible {
   font-size: 19px;
 }
 
+.entry-heading h3 a {
+  color: var(--heading);
+}
+
+.entry-heading h3 a:hover {
+  color: var(--blue);
+}
+
 .entry-heading span {
   flex: none;
   color: var(--muted);
@@ -317,6 +325,24 @@ button:focus-visible {
   margin: 8px 0 0;
   color: var(--muted);
   font-size: 13px;
+}
+
+.content .subsection-heading {
+  margin: 38px 0 0;
+  padding-bottom: 9px;
+  color: var(--heading);
+  border-bottom: 2px solid var(--blue);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.entry .project-links {
+  display: flex;
+  gap: 18px;
+  margin: 12px 0 0;
+  font-size: 13px;
+  font-weight: 600;
 }
 
 .entry.compact {
