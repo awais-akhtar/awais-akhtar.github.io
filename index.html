@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Awais Akhtar is a software engineer and MSc Big Data Technologies graduate building open-source systems for agentic AI, scientific AI, LLM adaptation, local inference, computer vision and machine learning systems."
+    content="Awais Akhtar is a software engineer and MSc Big Data Technologies graduate building open-source systems for agentic AI, scientific AI, LLM adaptation, local inference, computer vision, NLP and machine learning systems."
   >
 
   <link rel="canonical" href="https://awais-akhtar.github.io/">
@@ -16,7 +16,7 @@
   <meta property="og:title" content="Awais Akhtar | Agentic AI, Scientific AI & ML Systems">
   <meta
     property="og:description"
-    content="Open-source work in scientific agents, LLM systems, PEFT, local inference, computer vision, NLP and AI infrastructure."
+    content="Open-source work in scientific agents, PEFT, local AI inference, computer vision, NLP and AI infrastructure."
   >
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://awais-akhtar.github.io/">
@@ -26,7 +26,7 @@
   <meta name="twitter:title" content="Awais Akhtar | Agentic AI, Scientific AI & ML Systems">
   <meta
     name="twitter:description"
-    content="Software engineer building open-source systems for scientific agents, PEFT, local AI inference, computer vision and ML systems."
+    content="Software engineer building open-source systems for scientific agents, PEFT, local inference, computer vision and ML systems."
   >
 
   <link rel="stylesheet" href="styles.css">
@@ -94,6 +94,11 @@
         </li>
 
         <li>
+          <span>Open Source</span>
+          5 active PyPI packages
+        </li>
+
+        <li>
           <a href="mailto:awais918@gmail.com">Email</a>
         </li>
 
@@ -136,8 +141,9 @@
 
         <p>
           My current projects include <strong>OpenAgent</strong>, <strong>PEFT Doctor</strong>,
-          <strong>KernelLoom</strong> and <strong>VisionParse</strong>, alongside hands-on work in
-          LoRA/QLoRA fine-tuning, low-resource NLP, computer vision and AI-serving infrastructure.
+          <strong>KernelLoom</strong>, <strong>VisionParse</strong> and <strong>VeloxServer</strong>,
+          alongside practical work in LoRA/QLoRA fine-tuning, low-resource Urdu NLP,
+          computer vision, deterministic tool-using agents and AI-serving infrastructure.
           I am seeking doctoral research where I can deepen this work in scientific agents,
           foundation models, scientific machine learning and trustworthy AI systems.
         </p>
@@ -229,7 +235,7 @@
       <!-- OPEN SOURCE -->
       <section id="opensource">
         <div class="section-title-row">
-          <h2>Featured Open-Source Work</h2>
+          <h2>Open-Source Projects</h2>
           <a href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">
             All repositories
           </a>
@@ -245,18 +251,19 @@
                 </a>
               </h3>
             </div>
-            <span class="project-kind">Python</span>
+            <span class="project-kind">Python · Web · Local AI</span>
           </div>
 
           <p>
-            A privacy-first, self-hosted AI platform combining local model routing,
-            persistent memory, RAG, tool-using agents, multi-agent delegation,
-            workflow automation and scientific AI.
+            A privacy-first, self-hosted AI operating system that unifies conversation,
+            persistent memory, knowledge, agents, automation, communication, local models
+            and action in a user-owned platform.
           </p>
 
           <p>
-            Its scientific layer is designed around executable scientific workflows,
-            numerical/scientific tooling, engineering optimisation, verification,
+            The project includes local model routing, multi-agent delegation, RAG,
+            workflow automation, security controls and a Scientific Agent layer for
+            scientific workflows, numerical tooling, verification, engineering optimisation,
             multimodal evidence and materials-oriented experimentation.
           </p>
 
@@ -266,14 +273,14 @@
 
           <div class="project-links">
             <a href="https://github.com/awais-akhtar/OpenAgent" target="_blank" rel="noreferrer">
-              Repository
+              GitHub Repository
             </a>
           </div>
         </article>
 
         <div class="project-grid">
           <article class="project-card">
-            <span class="badge">LLM Reliability</span>
+            <span class="badge">PyPI · LLM Reliability</span>
 
             <h3>
               <a href="https://github.com/awais-akhtar/peft-doctor" target="_blank" rel="noreferrer">
@@ -282,15 +289,21 @@
             </h3>
 
             <p>
-              Pre-flight diagnostics and safe repair tooling for LoRA/QLoRA workflows,
-              covering model/config compatibility, datasets, memory risks, adapters,
-              checkpoints and common training failures.
+              A local pre-flight checker and repair tool for LoRA, QLoRA, PEFT, TRL,
+              Transformers, bitsandbytes and Accelerate training projects.
+            </p>
+
+            <p>
+              It checks for common fine-tuning failures before GPU time is wasted:
+              memory/OOM risk, NaN-prone settings, incorrect target modules, tokenizer
+              padding problems, chat-template issues, bad label masks, incomplete checkpoints,
+              unsafe adapter merges and distributed configuration conflicts.
             </p>
 
             <code>pip install peft-doctor</code>
 
             <p class="keywords">
-              PEFT · LoRA · QLoRA · Transformers · Diagnostics
+              PEFT · LoRA · QLoRA · Transformers · Memory Estimation · Adapter Validation
             </p>
 
             <div class="project-links">
@@ -304,7 +317,7 @@
           </article>
 
           <article class="project-card">
-            <span class="badge">Local AI Runtime</span>
+            <span class="badge">PyPI · Local AI Runtime</span>
 
             <h3>
               <a href="https://github.com/awais-akhtar/kernelloom" target="_blank" rel="noreferrer">
@@ -313,15 +326,16 @@
             </h3>
 
             <p>
-              Hardware-aware local AI infrastructure focused on model inspection,
-              runtime selection, inference execution, scheduling and efficient
-              use of available compute resources.
+              A local model runtime for GGUF and OpenVINO GenAI models with Python,
+              HTTP and RAG APIs. It supports llama.cpp execution, OpenVINO GenAI workers,
+              model warm-up, bounded caches, OpenAI-style chat/completion/embedding/streaming
+              endpoints and local retrieval using SQLite or optional FAISS.
             </p>
 
             <code>pip install kernelloom</code>
 
             <p class="keywords">
-              Local LLMs · GGUF · OpenVINO · Hardware-Aware Inference
+              GGUF · llama.cpp · OpenVINO GenAI · RAG · HTTP APIs · Local Inference
             </p>
 
             <div class="project-links">
@@ -335,7 +349,7 @@
           </article>
 
           <article class="project-card">
-            <span class="badge">Vision & Document AI</span>
+            <span class="badge">PyPI · Vision & Document AI</span>
 
             <h3>
               <a href="https://github.com/awais-akhtar/visionparse-free-ocr" target="_blank" rel="noreferrer">
@@ -344,15 +358,21 @@
             </h3>
 
             <p>
-              Computer-vision and document-intelligence toolkit combining OCR,
-              image preprocessing, object detection, structured information extraction
-              and optional language-model processing.
+              A practical document-intelligence toolkit that brings OCR, image preprocessing,
+              YOLO/object detection, localized text reconstruction, price extraction and
+              structured document parsing into one reusable package.
+            </p>
+
+            <p>
+              It supports Tesseract, EasyOCR, Keras OCR and Google Vision, can preserve
+              OCR layout through bounding boxes, use YOLO regions before OCR and optionally
+              apply LLM/LangChain cleanup after local extraction.
             </p>
 
             <code>pip install visionparse-free-ocr</code>
 
             <p class="keywords">
-              OCR · YOLO · OpenCV · Document AI · Multimodal Pipelines
+              OCR · YOLO · OpenCV · Layout Reconstruction · Price Extraction · Document AI
             </p>
 
             <div class="project-links">
@@ -366,7 +386,7 @@
           </article>
 
           <article class="project-card">
-            <span class="badge">AI Infrastructure</span>
+            <span class="badge">PyPI · AI Infrastructure</span>
 
             <h3>
               <a href="https://github.com/awais-akhtar/VeloxServer" target="_blank" rel="noreferrer">
@@ -375,15 +395,21 @@
             </h3>
 
             <p>
-              Pip-installable HTTP gateway and web server with reverse proxying,
-              streaming, TLS, metrics, authentication, caching, plugin hooks
-              and AI-oriented routes.
+              A clean-room, pip-installable HTTP gateway and web server for static serving,
+              reverse proxying, stream proxying, TLS, metrics, authentication, caching,
+              plugin hooks and AI model routes.
+            </p>
+
+            <p>
+              It also includes an AI deployment assistant that can inspect a project and
+              generate deployment configuration, systemd services, Dockerfiles, run scripts
+              and deployment documentation, with optional AI-assisted review and repair.
             </p>
 
             <code>pip install veloxserver</code>
 
             <p class="keywords">
-              HTTP · Reverse Proxy · AI Serving · Metrics · Security
+              HTTP Gateway · Reverse Proxy · TLS · Metrics · AI Serving · Deployment Automation
             </p>
 
             <div class="project-links">
@@ -395,9 +421,78 @@
               </a>
             </div>
           </article>
+
+          <article class="project-card">
+            <span class="badge">PyPI · Low-Resource NLP</span>
+
+            <h3>
+              <a href="https://github.com/awais-akhtar/urdu-nlp-tools" target="_blank" rel="noreferrer">
+                Urdu NLP Tools
+              </a>
+            </h3>
+
+            <p>
+              Practical Python utilities for Urdu and Roman Urdu NLP including
+              normalization, preprocessing, transliteration, lightweight augmentation,
+              classification metrics and sentiment analysis.
+            </p>
+
+            <p>
+              The package includes an immediately usable dependency-free lexicon sentiment
+              analyzer and an optional training path using TF-IDF and LinearSVC for users
+              who want to train on their own labelled datasets.
+            </p>
+
+            <code>pip install urdu-nlp-tools</code>
+
+            <p class="keywords">
+              Urdu NLP · Roman Urdu · Transliteration · Sentiment Analysis · Text Classification
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/awais-akhtar/urdu-nlp-tools" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://pypi.org/project/urdu-nlp-tools/" target="_blank" rel="noreferrer">
+                PyPI
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="badge">Applied Agent Architecture</span>
+
+            <h3>
+              <a href="https://github.com/awais-akhtar/OrderFlow-Agent" target="_blank" rel="noreferrer">
+                OrderFlow Agent
+              </a>
+            </h3>
+
+            <p>
+              A conversational task agent that keeps natural-language interaction flexible
+              while moving important actions into deterministic, auditable tools.
+            </p>
+
+            <p>
+              It manages separate user sessions, extracts structured order lines,
+              matches free text to a fixed catalogue, updates draft state through explicit
+              tools, requires confirmation for placement/cancellation, generates bills from
+              fixed prices and persists interaction history.
+            </p>
+
+            <p class="keywords">
+              Agents · Tool Use · Deterministic Execution · State · Approval Gates · Auditability
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/awais-akhtar/OrderFlow-Agent" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+            </div>
+          </article>
         </div>
 
-        <h3 class="subsection-heading">Experiments & Applied AI</h3>
+        <h3 class="subsection-heading">Research Experiments & Earlier Applied AI</h3>
 
         <article class="entry">
           <div class="entry-heading">
@@ -410,62 +505,19 @@
           </div>
 
           <p>
-            Practical experiments in parameter-efficient LLM adaptation,
-            including PEFT/LoRA workflows, adapter handling, model merging
-            and reproducible fine-tuning notebooks.
+            A working notebook collection from practical PEFT, LoRA, QLoRA-style and
+            Llama 2 summarisation experiments. The repository covers dataset shaping,
+            adapter loading, merged-model testing, adapter merging, reload validation
+            and the practical failure modes that later motivated PEFT Doctor.
           </p>
 
           <p class="keywords">
-            Transformers · PEFT · LoRA · QLoRA · LLMs
-          </p>
-        </article>
-
-        <article class="entry">
-          <div class="entry-heading">
-            <h3>
-              <a href="https://github.com/awais-akhtar/OrderFlow-Agent" target="_blank" rel="noreferrer">
-                OrderFlow Agent
-              </a>
-            </h3>
-            <span>Tool-using agent</span>
-          </div>
-
-          <p>
-            A conversational task-agent architecture that separates flexible
-            language interaction from deterministic state, validation,
-            confirmation and billing tools.
-          </p>
-
-          <p class="keywords">
-            Agents · Tool Use · State · Validation · Auditable Workflows
-          </p>
-        </article>
-
-        <article class="entry">
-          <div class="entry-heading">
-            <h3>
-              <a href="https://github.com/awais-akhtar/urdu-nlp-tools" target="_blank" rel="noreferrer">
-                Urdu NLP Tools
-              </a>
-            </h3>
-            <span>Low-resource NLP</span>
-          </div>
-
-          <p>
-            A Python toolkit for Urdu and Roman Urdu text normalization,
-            preprocessing, transliteration and sentiment-analysis workflows.
-          </p>
-
-          <p class="keywords">
-            Urdu NLP · Roman Urdu · Text Processing · Sentiment Analysis
+            Llama 2 · Transformers · PEFT · LoRA · QLoRA · Adapter Merging
           </p>
 
           <div class="project-links">
-            <a href="https://github.com/awais-akhtar/urdu-nlp-tools" target="_blank" rel="noreferrer">
+            <a href="https://github.com/awais-akhtar/fine-tuning-work" target="_blank" rel="noreferrer">
               GitHub
-            </a>
-            <a href="https://pypi.org/project/urdu-nlp-tools/" target="_blank" rel="noreferrer">
-              PyPI
             </a>
           </div>
         </article>
@@ -477,17 +529,32 @@
                 ShopDetect
               </a>
             </h3>
-            <span>Earlier applied AI</span>
+            <span>Local-first computer vision system</span>
           </div>
 
           <p>
-            An earlier applied computer-vision project retained as part of my
-            development path in practical vision systems.
+            A lightweight local-first incident reporting and camera-awareness application
+            for shops and superstores. It combines image-first reporting, an SQLite watchlist,
+            up to four webcam/HTTP/RTSP camera inputs, optional on-device face matching and
+            optional Telegram alerts in a browser-based desktop interface.
+          </p>
+
+          <p>
+            The core reporting workflow runs without third-party dependencies; the optional
+            vision backend adds OpenCV/face-recognition, compact face embeddings and threaded
+            camera workers. The application stores incidents and profile metadata locally,
+            keeps evidence files on disk and includes Windows/macOS/Linux build support.
           </p>
 
           <p class="keywords">
-            Computer Vision · Detection · Applied AI
+            Computer Vision · Face Matching · OpenCV · SQLite · RTSP · Local-First Software
           </p>
+
+          <div class="project-links">
+            <a href="https://github.com/awais-akhtar/shopdetect" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+          </div>
         </article>
       </section>
 
