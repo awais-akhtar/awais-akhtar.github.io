@@ -1,302 +1,716 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Awais Akhtar | Machine Learning and Computer Vision</title>
-    <meta name="description" content="Awais Akhtar is a Glasgow-based software engineer and MSc graduate seeking PhD opportunities in machine learning, computer vision and applied AI.">
-    <link rel="canonical" href="https://awais-akhtar.github.io/">
-    <meta property="og:title" content="Awais Akhtar | Machine Learning and Computer Vision">
-    <meta property="og:description" content="Research interests, selected projects, experience and education.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://awais-akhtar.github.io/">
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header class="masthead">
-      <div class="masthead-inner">
-        <a class="site-name" href="#biography">Awais Akhtar</a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-          <span></span><span></span><span></span>
-          <span class="screen-reader-text">Open navigation</span>
-        </button>
-        <nav id="site-nav" aria-label="Main navigation">
-          <a href="#biography">Biography</a>
-          <a href="#research">Research</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <main class="page-layout">
-      <aside class="profile" aria-label="Profile">
-        <img class="profile-photo" src="assets/awais-akhtar.jpeg" alt="Awais Akhtar" width="360" height="360">
-        <div class="profile-intro">
-          <h1>Awais Akhtar</h1>
-          <p>Machine Learning, Computer Vision and Applied AI</p>
+  <title>Awais Akhtar | Agentic AI, Scientific AI & ML Systems</title>
+
+  <meta
+    name="description"
+    content="Awais Akhtar is a software engineer and MSc Big Data Technologies graduate building open-source systems for agentic AI, scientific AI, LLM adaptation, local inference, computer vision and machine learning systems."
+  >
+
+  <link rel="canonical" href="https://awais-akhtar.github.io/">
+
+  <meta property="og:title" content="Awais Akhtar | Agentic AI, Scientific AI & ML Systems">
+  <meta
+    property="og:description"
+    content="Open-source work in scientific agents, LLM systems, PEFT, local inference, computer vision, NLP and AI infrastructure."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://awais-akhtar.github.io/">
+  <meta property="og:image" content="https://awais-akhtar.github.io/assets/awais-akhtar.jpeg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Awais Akhtar | Agentic AI, Scientific AI & ML Systems">
+  <meta
+    name="twitter:description"
+    content="Software engineer building open-source systems for scientific agents, PEFT, local AI inference, computer vision and ML systems."
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="site-name" href="#about">Awais Akhtar</a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Toggle navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#opensource">Open Source</a>
+        <a href="#academic">Academic Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-layout">
+    <aside class="profile" aria-label="Profile">
+      <img
+        class="profile-photo"
+        src="assets/awais-akhtar.jpeg"
+        alt="Awais Akhtar"
+        width="360"
+        height="360"
+      >
+
+      <div class="profile-intro">
+        <h1>Awais Akhtar</h1>
+        <p>Agentic AI · Scientific AI · Machine Learning Systems</p>
+      </div>
+
+      <p class="phd-status">
+        <span aria-hidden="true"></span>
+        Seeking PhD opportunities
+      </p>
+
+      <ul class="profile-links">
+        <li>
+          <span>Location</span>
+          Glasgow, UK
+        </li>
+
+        <li>
+          <span>Education</span>
+          MSc Big Data Technologies
+        </li>
+
+        <li>
+          <a href="mailto:awais918@gmail.com">Email</a>
+        </li>
+
+        <li>
+          <a href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/awais-akhtar11/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+        </li>
+
+        <li>
+          <a href="assets/awais-akhtar-cv.pdf" target="_blank" rel="noreferrer">
+            View CV
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <article class="content">
+      <!-- ABOUT -->
+      <section id="about" class="hero">
+        <p class="eyebrow">Software Engineer · Open-Source AI Builder</p>
+
+        <h2>
+          Building AI systems that reason, use tools, run locally
+          and verify their work.
+        </h2>
+
+        <p class="hero-lead">
+          I am a software engineer and MSc Big Data Technologies graduate interested in
+          agentic AI, scientific AI, foundation models and reliable machine-learning systems.
+          My recent open-source work focuses on systems that combine model reasoning with tools,
+          retrieval, local inference, workflow execution, verification and efficient model adaptation.
+        </p>
+
+        <p>
+          My current projects include <strong>OpenAgent</strong>, <strong>PEFT Doctor</strong>,
+          <strong>KernelLoom</strong> and <strong>VisionParse</strong>, alongside hands-on work in
+          LoRA/QLoRA fine-tuning, low-resource NLP, computer vision and AI-serving infrastructure.
+          I am seeking doctoral research where I can deepen this work in scientific agents,
+          foundation models, scientific machine learning and trustworthy AI systems.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="assets/awais-akhtar-cv.pdf" target="_blank" rel="noreferrer">
+            View CV
+          </a>
+
+          <a class="button" href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">
+            GitHub Profile
+          </a>
         </div>
-        <p class="phd-status"><span aria-hidden="true"></span>Seeking PhD opportunities</p>
-        <ul class="profile-links">
-          <li><span>Location</span>Glasgow, UK</li>
-          <li><span>Affiliation</span>Glasgow Caledonian University</li>
-          <li><a href="mailto:awais918@gmail.com">Email</a></li>
-          <li><a href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/awais-akhtar11/" target="_blank" rel="noreferrer">LinkedIn</a></li>
-          <li><a href="assets/awais-akhtar-cv.pdf" target="_blank" rel="noreferrer">Download CV</a></li>
-        </ul>
-      </aside>
 
-      <article class="content">
-        <section id="biography">
-          <h2>Biography</h2>
+        <div class="focus-strip" aria-label="Current research focus">
+          <span>Scientific Agents</span>
+          <span>Foundation Models</span>
+          <span>PEFT</span>
+          <span>Local AI</span>
+          <span>Verification</span>
+          <span>Multimodal AI</span>
+        </div>
+      </section>
+
+      <!-- RESEARCH -->
+      <section id="research">
+        <h2>Research Direction</h2>
+
+        <div class="notice">
+          <h3>Current focus</h3>
           <p>
-            Hi, I am Awais Akhtar, a data scientist and software engineer with more than two
-            years of experience in machine learning, AI-driven applications and technical
-            systems support. I recently completed an MSc in Big Data Technologies at Glasgow
-            Caledonian University. My interests are in machine learning, computer vision and
-            applied AI, with a focus on reliable systems for practical problems.
+            I am particularly interested in AI systems that can reason about technical
+            and scientific problems, interact with computational tools and simulations,
+            plan multi-step workflows, optimise designs and verify their own outputs.
           </p>
+        </div>
+
+        <div class="interest-list">
+          <article>
+            <h3>Scientific & Agentic AI</h3>
+            <p>
+              LLM-based agents for planning, tool use, computational workflows,
+              self-correction and scientific problem solving.
+            </p>
+          </article>
+
+          <article>
+            <h3>Foundation Models & PEFT</h3>
+            <p>
+              LLMs, multimodal models, LoRA/QLoRA, efficient adaptation,
+              evaluation and reliable fine-tuning.
+            </p>
+          </article>
+
+          <article>
+            <h3>Scientific Machine Learning</h3>
+            <p>
+              Surrogate modelling, neural operators, simulation-integrated ML
+              and learning for physical and engineering systems.
+            </p>
+          </article>
+
+          <article>
+            <h3>Trustworthy AI Systems</h3>
+            <p>
+              Verification, constrained execution, reproducibility, failure detection
+              and oversight for autonomous AI systems.
+            </p>
+          </article>
+
+          <article>
+            <h3>Multimodal AI</h3>
+            <p>
+              Vision-language pipelines, object detection, OCR,
+              document intelligence and evidence fusion.
+            </p>
+          </article>
+
+          <article>
+            <h3>ML Systems</h3>
+            <p>
+              Local inference, hardware-aware execution, model serving,
+              retrieval and production-oriented AI infrastructure.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- OPEN SOURCE -->
+      <section id="opensource">
+        <div class="section-title-row">
+          <h2>Featured Open-Source Work</h2>
+          <a href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">
+            All repositories
+          </a>
+        </div>
+
+        <article class="project-card flagship">
+          <div class="project-top">
+            <div>
+              <span class="badge">Flagship · Agentic & Scientific AI</span>
+              <h3>
+                <a href="https://github.com/awais-akhtar/OpenAgent" target="_blank" rel="noreferrer">
+                  OpenAgent
+                </a>
+              </h3>
+            </div>
+            <span class="project-kind">Python</span>
+          </div>
+
           <p>
-            My MSc dissertation explored robotic vision for aerospace manufacturing. I built
-            an object detection and orientation classification pipeline for aircraft wing-spar
-            alignment, working with limited data, changing lighting conditions and real-time
-            requirements.
+            A privacy-first, self-hosted AI platform combining local model routing,
+            persistent memory, RAG, tool-using agents, multi-agent delegation,
+            workflow automation and scientific AI.
           </p>
+
           <p>
-            As an Analyst Software Engineer at IBEX, I developed and integrated machine learning
-            capabilities into smart web applications and analytical dashboards. My work included
-            sentiment analysis, automated report building, image detection and auditing, predictive
-            dashboards, randomised quality-assurance tools, device auditing, rule- and decision-based
-            NLP chatbots, intelligent knowledge bases, causal recommendation systems, facial
-            recognition, OCR and generative chatbots. I built Django- and Flask-powered applications,
-            REST APIs and data dashboards, working across both frontend and backend development.
+            Its scientific layer is designed around executable scientific workflows,
+            numerical/scientific tooling, engineering optimisation, verification,
+            multimodal evidence and materials-oriented experimentation.
           </p>
+
+          <p class="keywords">
+            Agentic AI · Scientific AI · Multi-Agent Systems · RAG · Verification · Local Models
+          </p>
+
+          <div class="project-links">
+            <a href="https://github.com/awais-akhtar/OpenAgent" target="_blank" rel="noreferrer">
+              Repository
+            </a>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="badge">LLM Reliability</span>
+
+            <h3>
+              <a href="https://github.com/awais-akhtar/peft-doctor" target="_blank" rel="noreferrer">
+                PEFT Doctor
+              </a>
+            </h3>
+
+            <p>
+              Pre-flight diagnostics and safe repair tooling for LoRA/QLoRA workflows,
+              covering model/config compatibility, datasets, memory risks, adapters,
+              checkpoints and common training failures.
+            </p>
+
+            <code>pip install peft-doctor</code>
+
+            <p class="keywords">
+              PEFT · LoRA · QLoRA · Transformers · Diagnostics
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/awais-akhtar/peft-doctor" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://pypi.org/project/peft-doctor/" target="_blank" rel="noreferrer">
+                PyPI
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="badge">Local AI Runtime</span>
+
+            <h3>
+              <a href="https://github.com/awais-akhtar/kernelloom" target="_blank" rel="noreferrer">
+                KernelLoom
+              </a>
+            </h3>
+
+            <p>
+              Hardware-aware local AI infrastructure focused on model inspection,
+              runtime selection, inference execution, scheduling and efficient
+              use of available compute resources.
+            </p>
+
+            <code>pip install kernelloom</code>
+
+            <p class="keywords">
+              Local LLMs · GGUF · OpenVINO · Hardware-Aware Inference
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/awais-akhtar/kernelloom" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://pypi.org/project/kernelloom/" target="_blank" rel="noreferrer">
+                PyPI
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="badge">Vision & Document AI</span>
+
+            <h3>
+              <a href="https://github.com/awais-akhtar/visionparse-free-ocr" target="_blank" rel="noreferrer">
+                VisionParse
+              </a>
+            </h3>
+
+            <p>
+              Computer-vision and document-intelligence toolkit combining OCR,
+              image preprocessing, object detection, structured information extraction
+              and optional language-model processing.
+            </p>
+
+            <code>pip install visionparse-free-ocr</code>
+
+            <p class="keywords">
+              OCR · YOLO · OpenCV · Document AI · Multimodal Pipelines
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/awais-akhtar/visionparse-free-ocr" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://pypi.org/project/visionparse-free-ocr/" target="_blank" rel="noreferrer">
+                PyPI
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="badge">AI Infrastructure</span>
+
+            <h3>
+              <a href="https://github.com/awais-akhtar/VeloxServer" target="_blank" rel="noreferrer">
+                VeloxServer
+              </a>
+            </h3>
+
+            <p>
+              Pip-installable HTTP gateway and web server with reverse proxying,
+              streaming, TLS, metrics, authentication, caching, plugin hooks
+              and AI-oriented routes.
+            </p>
+
+            <code>pip install veloxserver</code>
+
+            <p class="keywords">
+              HTTP · Reverse Proxy · AI Serving · Metrics · Security
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/awais-akhtar/VeloxServer" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://pypi.org/project/veloxserver/" target="_blank" rel="noreferrer">
+                PyPI
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subsection-heading">Experiments & Applied AI</h3>
+
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/awais-akhtar/fine-tuning-work" target="_blank" rel="noreferrer">
+                Fine-Tuning Work
+              </a>
+            </h3>
+            <span>LLM experiments</span>
+          </div>
+
           <p>
-            I have also fine-tuned and applied LLaMA 2, BERT, GPT-2/3 and YOLO v6/v7/v8 for
-            specialised language and vision tasks, and have experience taking solutions from data
-            preparation and model development through integration, deployment and monitoring.
+            Practical experiments in parameter-efficient LLM adaptation,
+            including PEFT/LoRA workflows, adapter handling, model merging
+            and reproducible fine-tuning notebooks.
           </p>
-          <div class="notice">
-            <h3>PhD interests</h3>
-            <p>My background is relevant to a broad range of PhD projects across artificial intelligence, machine learning, data science and intelligent software systems. I am particularly interested in deep learning, computer vision, NLP and language models, causal machine learning, recommender systems, predictive analytics, decision-support applications and the engineering of reliable ML systems from experimentation to deployment.</p>
-          </div>
-          <p class="biography-actions">
-            <a class="cv-button" href="assets/awais-akhtar-cv.pdf" download>Download CV</a>
+
+          <p class="keywords">
+            Transformers · PEFT · LoRA · QLoRA · LLMs
           </p>
-        </section>
+        </article>
 
-        <section id="research">
-          <h2>Research Interests</h2>
-          <div class="interest-list">
-            <article>
-              <h3>Machine Learning and Deep Learning</h3>
-              <p>Supervised, unsupervised and neural approaches for prediction, classification and practical decision-making.</p>
-            </article>
-            <article>
-              <h3>Computer Vision</h3>
-              <p>Object detection, image classification, facial recognition and robust visual systems for real-world environments.</p>
-            </article>
-            <article>
-              <h3>NLP and Language Models</h3>
-              <p>Text classification, information extraction, conversational systems, transformers and model fine-tuning.</p>
-            </article>
-            <article>
-              <h3>Causal ML and Recommender Systems</h3>
-              <p>Causal methods and personalised recommendation systems for useful, data-driven interventions.</p>
-            </article>
-            <article>
-              <h3>Intelligent Decision Support</h3>
-              <p>Predictive analytics, smart dashboards and integrated applications that turn model outputs into practical decisions.</p>
-            </article>
-            <article>
-              <h3>ML Systems and Deployment</h3>
-              <p>End-to-end systems spanning data preparation, model evaluation, APIs, cloud deployment and operational monitoring.</p>
-            </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/awais-akhtar/OrderFlow-Agent" target="_blank" rel="noreferrer">
+                OrderFlow Agent
+              </a>
+            </h3>
+            <span>Tool-using agent</span>
           </div>
-        </section>
 
-        <section id="projects">
-          <div class="section-title-row">
-            <h2>Selected Projects</h2>
-            <a href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">View GitHub</a>
+          <p>
+            A conversational task-agent architecture that separates flexible
+            language interaction from deterministic state, validation,
+            confirmation and billing tools.
+          </p>
+
+          <p class="keywords">
+            Agents · Tool Use · State · Validation · Auditable Workflows
+          </p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/awais-akhtar/urdu-nlp-tools" target="_blank" rel="noreferrer">
+                Urdu NLP Tools
+              </a>
+            </h3>
+            <span>Low-resource NLP</span>
           </div>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3>Robotic Vision System for Industrial Alignment</h3>
-              <span>2025</span>
-            </div>
-            <p class="entry-meta">MSc dissertation</p>
-            <p>A two-stage computer vision pipeline for detecting an aircraft wing spar and estimating its relative rotation to support robotic-arm alignment. The orientation classifier achieved 92% accuracy.</p>
-            <p class="keywords">YOLO · ResNet-50 · MobileNet · Python</p>
-          </article>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3>Facial Recognition Attendance System</h3>
-              <span>2021</span>
-            </div>
-            <p class="entry-meta">University capstone project</p>
-            <p>A Python and OpenCV application that identifies students and records attendance automatically.</p>
-            <p class="keywords">OpenCV · Face recognition · Python</p>
-          </article>
 
-          <h3 class="subsection-heading">Libraries</h3>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3><a href="https://pypi.org/project/peft-doctor/" target="_blank" rel="noreferrer">PEFT Doctor</a></h3>
-              <span>Python package</span>
-            </div>
-            <p>Local pre-flight checks, safe fixes, checkpoint recovery and failure explanations for LoRA and QLoRA fine-tuning.</p>
-            <p class="keywords">pip install peft-doctor</p>
-            <p class="project-links"><a href="https://pypi.org/project/peft-doctor/" target="_blank" rel="noreferrer">PyPI</a><a href="https://github.com/awais-akhtar/peft-doctor" target="_blank" rel="noreferrer">Source code</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3><a href="https://pypi.org/project/veloxserver/" target="_blank" rel="noreferrer">VeloxServer</a></h3>
-              <span>Python package</span>
-            </div>
-            <p>A pip-installable HTTP gateway and web server with static routes, reverse proxying, streaming, TLS, metrics, authentication and AI model routes.</p>
-            <p class="keywords">pip install veloxserver</p>
-            <p class="project-links"><a href="https://pypi.org/project/veloxserver/" target="_blank" rel="noreferrer">PyPI</a><a href="https://github.com/awais-akhtar/VeloxServer" target="_blank" rel="noreferrer">Source code</a></p>
-          </article>
+          <p>
+            A Python toolkit for Urdu and Roman Urdu text normalization,
+            preprocessing, transliteration and sentiment-analysis workflows.
+          </p>
 
-          <h3 class="subsection-heading">GitHub Projects</h3>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3><a href="https://github.com/awais-akhtar/OpenAgent" target="_blank" rel="noreferrer">OpenAgent</a></h3>
-              <span>Python</span>
-            </div>
-            <p>A privacy-first, self-hosted AI operating system for conversation, memory, knowledge, agents, automation and local models.</p>
-            <p class="project-links"><a href="https://github.com/awais-akhtar/OpenAgent" target="_blank" rel="noreferrer">View repository</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3><a href="https://github.com/awais-akhtar/peft-doctor" target="_blank" rel="noreferrer">peft-doctor</a></h3>
-              <span>Python</span>
-            </div>
-            <p>Source repository for the PEFT Doctor fine-tuning diagnostics and troubleshooting toolkit.</p>
-            <p class="project-links"><a href="https://github.com/awais-akhtar/peft-doctor" target="_blank" rel="noreferrer">View repository</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3><a href="https://github.com/awais-akhtar/shopdetect" target="_blank" rel="noreferrer">ShopDetect</a></h3>
-              <span>Project</span>
-            </div>
-            <p>Source repository for the ShopDetect project.</p>
-            <p class="project-links"><a href="https://github.com/awais-akhtar/shopdetect" target="_blank" rel="noreferrer">View repository</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3><a href="https://github.com/awais-akhtar/VeloxServer" target="_blank" rel="noreferrer">VeloxServer</a></h3>
-              <span>Python</span>
-            </div>
-            <p>Source repository for the VeloxServer HTTP gateway and extensible web server.</p>
-            <p class="project-links"><a href="https://github.com/awais-akhtar/VeloxServer" target="_blank" rel="noreferrer">View repository</a></p>
-          </article>
-        </section>
+          <p class="keywords">
+            Urdu NLP · Roman Urdu · Text Processing · Sentiment Analysis
+          </p>
 
-        <section id="experience">
-          <h2>Experience</h2>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3>IT Field Engineer</h3>
-              <span>Mar 2025–present</span>
-            </div>
-            <p class="entry-meta">BREARIACH Ltd · Glasgow, UK</p>
-            <p>Provide on-site infrastructure and network support across client locations, including troubleshooting, incident documentation and service continuity.</p>
-          </article>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3>Analyst Software Engineer</h3>
-              <span>Jul 2022–Jan 2024</span>
-            </div>
-            <p class="entry-meta">IBEX · Lahore, Pakistan</p>
-            <p>Built and supported applications for sentiment analysis, predictive dashboards, OCR, chatbots and image auditing.</p>
-          </article>
-        </section>
-
-        <section id="education">
-          <h2>Education</h2>
-          <article class="entry compact">
-            <div class="entry-heading">
-              <h3>MSc Big Data Technologies</h3>
-              <span>2024–2025</span>
-            </div>
-            <p class="entry-meta">Glasgow Caledonian University, UK</p>
-            <p class="degree-result"><strong>70.6% credit-weighted average</strong></p>
-            <p class="degree-highlights">Highlights: Software Engineering and DevOps 84% · Big Data Platforms 80% · Dissertation 73%</p>
-          </article>
-          <article class="entry compact">
-            <div class="entry-heading">
-              <h3>BSc (Hons) Business Computing and Information Systems</h3>
-              <span>2020–2021</span>
-            </div>
-            <p class="entry-meta">University of Central Lancashire, UK</p>
-            <p class="degree-result"><strong>Upper Second Class Honours (2:1) · 65.80% overall APM</strong></p>
-          </article>
-          <article class="entry compact">
-            <div class="entry-heading">
-              <h3>Pearson BTEC Level 5 Higher National Diploma in Computing</h3>
-              <span>2018–2020</span>
-            </div>
-            <p class="entry-meta">British Education and Training Systems · Pearson</p>
-            <p class="degree-result"><strong>Overall grade: Distinction</strong></p>
-            <p class="degree-highlights">Seven units graded Distinction, including Computing Research Project, Business Intelligence, Strategic Information Systems and Application Programming Interfaces.</p>
-          </article>
-          <article class="entry compact">
-            <div class="entry-heading">
-              <h3>Diploma of Associate Engineer in Electrical Technology</h3>
-              <span>2011–2014</span>
-            </div>
-            <p class="entry-meta">Quaid-e-Azam College of Engineering and Technology · Punjab Board of Technical Education</p>
-            <p class="degree-result"><strong>Grade B · 2,449/3,550 marks (69.0%)</strong></p>
-          </article>
-        </section>
-
-        <section id="skills">
-          <h2>Technical Skills</h2>
-          <div class="skills-list">
-            <p><strong>Machine learning:</strong> Python, scikit-learn, TensorFlow, Keras, PyTorch, PyCaret, OpenCV, YOLO, Dlib, Pandas and NumPy.</p>
-            <p><strong>NLP and language models:</strong> BERT, LLaMA 2, GPT-2/3, RASA, Dialogflow, LangChain, LlamaIndex, spaCy, NLTK and FastText.</p>
-            <p><strong>Web and backend:</strong> Django, Django REST Framework, Flask, REST APIs, Swagger, HTML, CSS, JavaScript and Bootstrap.</p>
-            <p><strong>Data and visualisation:</strong> PostgreSQL, MySQL, SQL Server, MongoDB, Power BI, Streamlit, Plotly, Dash, Matplotlib and Seaborn.</p>
-            <p><strong>Deployment and cloud:</strong> Docker, Heroku, AWS, Azure, Google Cloud Platform, Git and GitHub.</p>
+          <div class="project-links">
+            <a href="https://github.com/awais-akhtar/urdu-nlp-tools" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+            <a href="https://pypi.org/project/urdu-nlp-tools/" target="_blank" rel="noreferrer">
+              PyPI
+            </a>
           </div>
-        </section>
+        </article>
 
-        <section id="contact">
-          <h2>Contact</h2>
-          <p>I welcome conversations about PhD opportunities, research collaboration and applied machine learning projects.</p>
-          <p>Email me at <a href="mailto:awais918@gmail.com">awais918@gmail.com</a> or connect with me on <a href="https://www.linkedin.com/in/awais-akhtar11/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
-        </section>
-      </article>
-    </main>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/awais-akhtar/shopdetect" target="_blank" rel="noreferrer">
+                ShopDetect
+              </a>
+            </h3>
+            <span>Earlier applied AI</span>
+          </div>
 
-    <footer class="site-footer">
-      <div>
-        <span>© 2026 Awais Akhtar</span>
-        <a href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">GitHub</a>
-      </div>
-    </footer>
+          <p>
+            An earlier applied computer-vision project retained as part of my
+            development path in practical vision systems.
+          </p>
 
-    <script>
-      const button = document.querySelector('.menu-button');
-      const navigation = document.querySelector('#site-nav');
+          <p class="keywords">
+            Computer Vision · Detection · Applied AI
+          </p>
+        </article>
+      </section>
 
-      button.addEventListener('click', () => {
-        const isOpen = button.getAttribute('aria-expanded') === 'true';
-        button.setAttribute('aria-expanded', String(!isOpen));
-        navigation.classList.toggle('is-open');
-      });
+      <!-- ACADEMIC -->
+      <section id="academic">
+        <h2>Academic Research</h2>
 
-      navigation.addEventListener('click', (event) => {
-        if (event.target.matches('a')) {
-          button.setAttribute('aria-expanded', 'false');
-          navigation.classList.remove('is-open');
-        }
-      });
-    </script>
-  </body>
+        <article class="entry featured-academic">
+          <div class="entry-heading">
+            <h3>Robotic Vision System for Industrial Alignment</h3>
+            <span>MSc dissertation</span>
+          </div>
+
+          <p class="entry-meta">
+            Glasgow Caledonian University
+          </p>
+
+          <p>
+            A two-stage computer-vision pipeline for detecting an aircraft wing spar
+            and estimating its relative rotation to support robotic-arm alignment under
+            limited data, changing lighting and real-time constraints.
+            The orientation classifier achieved 92% accuracy.
+          </p>
+
+          <p class="keywords">
+            YOLO · ResNet-50 · MobileNet · Python · Robotic Vision
+          </p>
+        </article>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience">
+        <h2>Experience</h2>
+
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>IT Field Engineer</h3>
+            <span>Mar 2025–present</span>
+          </div>
+
+          <p class="entry-meta">
+            BREARIACH Ltd · Glasgow, UK
+          </p>
+
+          <p>
+            On-site infrastructure and network support across client locations,
+            including troubleshooting, incident documentation and service continuity.
+          </p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Analyst Software Engineer</h3>
+            <span>Jul 2022–Jan 2024</span>
+          </div>
+
+          <p class="entry-meta">
+            IBEX · Lahore, Pakistan
+          </p>
+
+          <p>
+            Developed and integrated ML-enabled applications spanning sentiment analysis,
+            predictive dashboards, OCR, conversational systems, image auditing
+            and backend/API development.
+          </p>
+        </article>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education">
+        <h2>Education</h2>
+
+        <article class="entry compact">
+          <div class="entry-heading">
+            <h3>MSc Big Data Technologies</h3>
+            <span>2024–2025</span>
+          </div>
+
+          <p class="entry-meta">
+            Glasgow Caledonian University, UK
+          </p>
+
+          <p class="degree-result">
+            <strong>Formal award: Pass · Credit-weighted module average: 70.6%</strong>
+          </p>
+
+          <p class="degree-highlights">
+            Software Engineering & DevOps 84% · Big Data Platforms 80% · Dissertation 73%
+          </p>
+        </article>
+
+        <article class="entry compact">
+          <div class="entry-heading">
+            <h3>BSc (Hons) Business Computing and Information Systems</h3>
+            <span>2020–2021</span>
+          </div>
+
+          <p class="entry-meta">
+            University of Central Lancashire, UK
+          </p>
+
+          <p class="degree-result">
+            <strong>Upper Second Class Honours (2:1) · 65.80% overall APM</strong>
+          </p>
+        </article>
+
+        <article class="entry compact">
+          <div class="entry-heading">
+            <h3>Pearson BTEC Level 5 Higher National Diploma in Computing</h3>
+            <span>2018–2020</span>
+          </div>
+
+          <p class="entry-meta">
+            British Education and Training Systems · Pearson
+          </p>
+
+          <p class="degree-result">
+            <strong>Overall grade: Distinction</strong>
+          </p>
+        </article>
+
+        <article class="entry compact">
+          <div class="entry-heading">
+            <h3>Diploma of Associate Engineer in Electrical Technology</h3>
+            <span>2011–2014</span>
+          </div>
+
+          <p class="entry-meta">
+            Punjab Board of Technical Education
+          </p>
+
+          <p class="degree-result">
+            <strong>Grade B · 2,449/3,550 marks (69.0%)</strong>
+          </p>
+        </article>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <h2>Technical Capabilities</h2>
+
+        <div class="skills-list">
+          <p>
+            <strong>AI & foundation models:</strong>
+            PyTorch, Transformers, PEFT, LoRA/QLoRA, LLMs,
+            embeddings and multimodal pipelines.
+          </p>
+
+          <p>
+            <strong>Agents & LLM systems:</strong>
+            agent orchestration, tool use, RAG, workflow execution,
+            verification, memory and local model routing.
+          </p>
+
+          <p>
+            <strong>Scientific & classical ML:</strong>
+            NumPy, SciPy, scikit-learn, numerical modelling,
+            optimisation, surrogate modelling and evaluation.
+          </p>
+
+          <p>
+            <strong>Vision & NLP:</strong>
+            YOLO, OpenCV, OCR, image classification,
+            document intelligence, Urdu/Roman Urdu NLP and sentiment analysis.
+          </p>
+
+          <p>
+            <strong>AI infrastructure:</strong>
+            GGUF, llama.cpp, OpenVINO, model serving,
+            HTTP APIs, retrieval systems and hardware-aware execution.
+          </p>
+
+          <p>
+            <strong>Software engineering:</strong>
+            Python, Django, Flask, REST APIs, Docker, Linux,
+            Git/GitHub, SQL and CI/testing workflows.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2>Contact</h2>
+
+        <p>
+          I welcome conversations about PhD opportunities,
+          research collaboration and open-source AI systems.
+        </p>
+
+        <p class="contact-links">
+          <a href="mailto:awais918@gmail.com">awais918@gmail.com</a>
+          <span>·</span>
+          <a href="https://github.com/awais-akhtar/" target="_blank" rel="noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://www.linkedin.com/in/awais-akhtar11/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <span>© 2026 Awais Akhtar</span>
+      <span>Agentic AI · Scientific AI · ML Systems</span>
+    </div>
+  </footer>
+
+  <script>
+    const button = document.querySelector(".menu-button");
+    const navigation = document.querySelector("#site-nav");
+
+    button.addEventListener("click", () => {
+      const isOpen = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!isOpen));
+      navigation.classList.toggle("is-open");
+    });
+
+    navigation.addEventListener("click", (event) => {
+      if (event.target.matches("a")) {
+        button.setAttribute("aria-expanded", "false");
+        navigation.classList.remove("is-open");
+      }
+    });
+  </script>
+</body>
 </html>
