@@ -19,8 +19,11 @@ memory, RAG, multi-agent workflows, scientific AI and verification.
 ### PEFT Doctor
 Diagnostics and safe repair tooling for LoRA/QLoRA fine-tuning.
 
+### MyJarvis
+Local Windows assistant with voice, vision, OCR and desktop automation.
+
 ### KernelLoom
-Adaptive local AI inference across CPU, GPU and NPU.
+Local inference runtime for GGUF and OpenVINO GenAI models.
 
 ### VisionParse
 OCR, computer vision and document-intelligence toolkit.
@@ -36,6 +39,9 @@ Deterministic tool-using conversational agent.
 
 ### Urdu NLP Tools
 Urdu/Roman Urdu preprocessing and sentiment-analysis utilities.
+
+### ShopDetect
+Local incident reporting and camera monitoring for shops.
 
 ## Research Interests
 
